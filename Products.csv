@@ -1,0 +1,81 @@
+Product_ID,Product_Name,Theme,Category,Price,Cost,Launch_Date,Product_Rating
+P001,Artist Poster Card #001,Music,Portrait Card,179,63.27,2024-12-11,4.5
+P002,Album Art Card #002,Music,Postcard,79,22.83,2025-01-20,3.6
+P003,Anime Portrait Card #003,Anime,Postcard,299,121.35,2025-05-18,4.3
+P004,Anime Quote Card #004,Anime,Poster Card,229,87.5,2024-12-19,3.6
+P005,K-Drama Couple Card #005,K-Drama,Portrait Card,229,70.76,2025-03-26,4.3
+P006,Anime Quote Card #006,Anime,Quote Card,99,56.62,2025-04-12,3.3
+P007,Trend Poster Card #007,Pop Culture,Postcard,349,117.85,2024-11-05,3.3
+P008,Sitcom Quote Card #008,Sitcom,Customized Card,149,80.45,2025-04-13,3.7
+P009,Drama Quote Card #009,K-Drama,Poster Card,199,68.23,2025-02-14,4.5
+P010,Artist Poster Card #010,Music,Postcard,119,52.39,2025-02-03,3.5
+P011,Dialogue Poster #011,Bollywood,Customized Card,299,103.42,2025-03-16,4.7
+P012,Anime Portrait Card #012,Anime,Poster Card,199,79.67,2024-11-03,3.6
+P013,Actor Portrait Card #013,K-Drama,Poster Card,249,99.27,2025-08-26,4.0
+P014,Pop Culture Portrait #014,Pop Culture,Poster Card,299,132.07,2025-10-18,4.3
+P015,Bollywood Movie Card #015,Bollywood,Customized Card,119,51.51,2024-11-16,4.6
+P016,Artist Poster Card #016,Music,Poster Card,119,61.6,2025-05-05,4.3
+P017,Dialogue Poster #017,Bollywood,Quote Card,249,109.24,2025-07-11,4.7
+P018,Anime Quote Card #018,Anime,Portrait Card,299,151.07,2025-10-29,4.4
+P019,Album Art Card #019,Music,Customized Card,119,49.52,2025-10-05,4.8
+P020,Pop Culture Portrait #020,Pop Culture,Postcard,299,165.58,2025-08-17,3.7
+P021,Character Poster Card #021,Sitcom,Poster Card,119,52.58,2025-11-03,4.9
+P022,Anime Poster Card #022,Anime,Postcard,249,71.17,2025-04-04,4.8
+P023,Pop Culture Portrait #023,Pop Culture,Poster Card,149,80.97,2024-11-10,3.4
+P024,Destination Postcard #024,Travel,Portrait Card,119,37.9,2025-06-01,4.9
+P025,Custom Meme Card #025,Memes,Customized Card,349,142.02,2025-01-17,4.9
+P026,Character Poster Card #026,Sitcom,Customized Card,199,81.87,2025-06-22,4.0
+P027,Sitcom Quote Card #027,Sitcom,Poster Card,199,56.98,2025-07-11,3.6
+P028,Sitcom Quote Card #028,Sitcom,Portrait Card,79,27.55,2024-10-17,4.7
+P029,Song Lyric Card #029,Music,Postcard,179,86.04,2025-01-18,4.2
+P030,City Poster Card #030,Travel,Poster Card,229,77.2,2024-11-19,4.4
+P031,Drama Quote Card #031,K-Drama,Quote Card,249,134.25,2024-10-28,4.4
+P032,Album Art Card #032,Music,Portrait Card,199,103.52,2024-11-25,3.6
+P033,Character Poster Card #033,Sitcom,Postcard,119,48.38,2025-02-20,4.0
+P034,Artist Poster Card #034,Music,Quote Card,99,29.22,2025-07-04,4.7
+P035,Song Lyric Card #035,Music,Poster Card,229,97.48,2025-01-18,4.8
+P036,Anime Poster Card #036,Anime,Poster Card,79,45.47,2025-02-13,4.9
+P037,City Poster Card #037,Travel,Customized Card,299,143.09,2025-06-07,3.5
+P038,Pop Culture Portrait #038,Pop Culture,Poster Card,349,174.75,2024-11-01,4.5
+P039,Anime Quote Card #039,Anime,Portrait Card,249,107.28,2025-06-29,3.5
+P040,Song Lyric Card #040,Music,Poster Card,349,104.84,2025-01-29,3.9
+P041,Episode Memory Card #041,Sitcom,Postcard,79,36.8,2025-05-03,4.4
+P042,K-Drama Couple Card #042,K-Drama,Customized Card,199,69.97,2025-04-21,3.4
+P043,Trend Poster Card #043,Pop Culture,Quote Card,99,28.0,2025-08-15,5.0
+P044,Artist Poster Card #044,Music,Portrait Card,149,64.33,2024-12-07,4.9
+P045,Album Art Card #045,Music,Poster Card,179,58.59,2025-12-01,4.2
+P046,Iconic Moment Card #046,Pop Culture,Postcard,299,84.42,2025-11-23,4.2
+P047,Album Art Card #047,Music,Poster Card,99,54.14,2025-10-16,4.2
+P048,Iconic Moment Card #048,Pop Culture,Customized Card,149,73.8,2025-01-13,4.4
+P049,Trend Poster Card #049,Pop Culture,Postcard,179,98.74,2024-10-27,3.4
+P050,Bollywood Movie Card #050,Bollywood,Customized Card,79,30.03,2024-12-06,4.3
+P051,Iconic Moment Card #051,Pop Culture,Poster Card,249,110.93,2025-05-07,4.2
+P052,Artist Poster Card #052,Music,Portrait Card,119,52.8,2025-12-02,3.9
+P053,Meme Reaction Card #053,Memes,Quote Card,79,29.43,2025-11-12,4.9
+P054,Anime Portrait Card #054,Anime,Customized Card,149,71.53,2025-03-31,4.6
+P055,Dialogue Poster #055,Bollywood,Postcard,119,66.37,2025-01-30,4.8
+P056,Meme Reaction Card #056,Memes,Quote Card,119,59.62,2025-03-20,4.6
+P057,Actor Portrait Card #057,Bollywood,Poster Card,119,61.43,2024-11-25,3.9
+P058,Anime Portrait Card #058,Anime,Quote Card,149,78.22,2025-05-24,3.8
+P059,Sitcom Quote Card #059,Sitcom,Poster Card,149,59.53,2025-02-20,4.8
+P060,Iconic Moment Card #060,Pop Culture,Customized Card,299,119.57,2025-07-02,3.8
+P061,Anime Poster Card #061,Anime,Portrait Card,119,54.05,2025-02-13,3.3
+P062,Dialogue Poster #062,Bollywood,Customized Card,199,81.77,2025-06-19,3.4
+P063,Sitcom Quote Card #063,Sitcom,Customized Card,229,64.24,2025-11-17,4.2
+P064,Character Poster Card #064,Sitcom,Customized Card,99,55.9,2025-03-19,4.3
+P065,Artist Poster Card #065,Music,Customized Card,179,85.93,2025-03-17,3.9
+P066,Pop Culture Portrait #066,Pop Culture,Postcard,149,60.51,2025-04-13,4.4
+P067,Custom Meme Card #067,Memes,Postcard,179,71.93,2025-12-01,3.2
+P068,Trend Poster Card #068,Pop Culture,Poster Card,349,161.24,2025-03-14,4.0
+P069,Destination Postcard #069,Travel,Poster Card,249,129.01,2025-11-12,4.5
+P070,Artist Poster Card #070,Music,Customized Card,349,132.81,2025-11-24,4.9
+P071,Sitcom Quote Card #071,Sitcom,Customized Card,149,48.31,2024-10-24,3.6
+P072,Travel Memory Card #072,Travel,Postcard,249,100.68,2025-08-19,4.2
+P073,Actor Portrait Card #073,Bollywood,Quote Card,149,48.32,2025-09-18,3.2
+P074,Song Lyric Card #074,Music,Quote Card,119,62.03,2025-09-22,4.1
+P075,Anime Portrait Card #075,Anime,Postcard,99,41.28,2025-11-15,4.0
+P076,Actor Portrait Card #076,K-Drama,Quote Card,299,122.0,2025-07-08,4.0
+P077,Funny Meme Poster #077,Memes,Quote Card,179,90.49,2025-12-05,4.3
+P078,City Poster Card #078,Travel,Poster Card,249,75.51,2025-02-24,3.6
+P079,Actor Portrait Card #079,K-Drama,Customized Card,99,31.83,2025-01-27,3.9
+P080,Meme Reaction Card #080,Memes,Poster Card,229,92.12,2025-07-05,4.0
